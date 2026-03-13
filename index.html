@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Milk-V Mars Custom Repo</title>
+    <style>
+        body { font-family: sans-serif; line-height: 1.6; max-width: 800px; margin: 40px auto; padding: 0 20px; color: #333; }
+        h1 { color: #003594; border-bottom: 2px solid #003594; }
+        code { background: #f4f4f4; padding: 2px 5px; border-radius: 3px; font-family: monospace; }
+        .box { background: #eef4ff; border-left: 5px solid #003594; padding: 15px; margin: 20px 0; }
+        pre { background: #222; color: #fff; padding: 15px; border-radius: 5px; overflow-x: auto; }
+    </style>
+</head>
+<body>
+    <h1>Milk-V Mars / RISC-V Repository</h1>
+    <p>Custom Debian Trixie packages, including <strong>Kernel 7.0.0-rc3</strong> and <strong>PowerVR (BXE-4-32)</strong> drivers.</p>
+
+    <div class="box">
+        <h3>How to use this repository:</h3>
+        <p>1. Download the GPG key:</p>
+        <pre>wget -qO - https://YOUR_USERNAME.github.io/YOUR_REPO/key.asc | sudo apt-key add -</pre>
+        
+        <p>2. Add to your sources:</p>
+        <pre>echo "deb https://YOUR_USERNAME.github.io/YOUR_REPO/ trixie main" | sudo tee /etc/sources.list.d/mars-custom.list</pre>
+        
+        <p>3. Update and Install:</p>
+        <pre>sudo apt update && sudo apt install linux-image-7.0.0-rc3-riscv64</pre>
+    </div>
+
+    <p><small>Build Status: Experimental | Architecture: riscv64</small></p>
+</body>
+</html>
